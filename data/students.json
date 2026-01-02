@@ -1,0 +1,6 @@
+[
+  {"name": "Virat Kohli", "studentID": "CS2024001", "password": "student1", "section": "CS-B"},
+  {"name": "Rohit Sharma", "studentID": "CS2024002", "password": "student2", "section": "CS-A"},
+  {"name": "M.S.Dhoni", "studentID": "CS2024003", "password": "student3", "section": "CS-B"}
+  
+]
